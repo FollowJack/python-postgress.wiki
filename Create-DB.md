@@ -1,6 +1,6 @@
 # Links
 Postgress Tutorial: https://launchschool.com/blog/how-to-install-postgresql-on-a-mac   
-Wrapper lib for postgres libpg client: http://initd.org/psycopg/docs/install.html 
+Wrapper lib for postgres libpg client: http://initd.org/psycopg/docs/install.html   
 Exit shell: https://stackoverflow.com/questions/9463318/how-to-exit-from-postgresql-command-line-utility-psql 
 
 # Install Postgress on Mac   
